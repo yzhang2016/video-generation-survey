@@ -620,6 +620,7 @@ Holistic Attribute Control \[[PDF](https://openaccess.thecvf.com/content_ECCV_20
 
 [arxiv 2026.09] LynnReal-Omni: Native multi-modal Video Generation for Agentic Visual Workflows  [[PDF](https://arxiv.org/abs/2609.15863),[Page](https://github.com/LynnReal-AI/LynnReal-Omni)] ![Code](https://img.shields.io/github/stars/LynnReal-AI/LynnReal-Omni?style=social&label=Star)
 
+[arxiv 2026.10]Auto-Director: Leveraging Multi-Agent Collaboration for Autonomous Video Editing [[PDF](https://arxiv.org/abs/2610.28346)]
 
 [arxiv 2026.03]   [[PDF](),[Page]()] ![Code](https://img.shields.io/github/stars/xxx?style=social&label=Star)
 
@@ -1178,7 +1179,9 @@ Holistic Attribute Control \[[PDF](https://openaccess.thecvf.com/content_ECCV_20
 
 [arxiv 2026.10]Looking Ahead: Modeling Future Evolution in Autoregressive Video Generation [[PDF](https://arxiv.org/abs/2610.29989),[Page](https://hellorpg.github.io/looking-ahead/)] ![Code](https://img.shields.io/github/stars/TencentARC/Looking-Ahead?style=social&label=Star)
 
-[arxiv 2026.03]   [[PDF](),[Page]()] ![Code](https://img.shields.io/github/stars/xxx?style=social&label=Star)
+[arxiv 2026.10]Speculative Forcing for Efficient Autoregressive Video Generation [[PDF](https://arxiv.org/abs/2610.22347)]
+
+[arxiv 2026.10]Connected Self Forcing: Beyond Local Learning in Video Autoregression [[PDF](https://arxiv.org/abs/2610.12156),[Page](https://eastbeanzhang.github.io/CSF/)]
 
 ## end of long video
 
@@ -3726,6 +3729,9 @@ Holistic Attribute Control \[[PDF](https://openaccess.thecvf.com/content_ECCV_20
 
 [arxiv 2026.08] StreamAV-Bench: A Comprehensive Benchmark for Streaming Audio-Video Generation  [[PDF](https://arxiv.org/abs/2608.26336)]
 
+[arxiv 2026.10]StreamEval: Evaluating Interactive Streaming Video Generation Models [[PDF](https://arxiv.org/abs/2610.28402),[Page](https://streameval.ai/?family=streaming_interaction&group=general_interaction)]
+
+
 ## end of evaluation
 
 
@@ -4024,6 +4030,10 @@ Holistic Attribute Control \[[PDF](https://openaccess.thecvf.com/content_ECCV_20
 
 [arxiv 2026.10]Sparsity Should Be ALLOTted by Output: Training-Free Allocation of Block-Sparse Attention for Video Diffusion Transformers [[PDF](https://arxiv.org/abs/2610.29441)]
 
+[arxiv 2026.10]MORCA: Offline-to-Online Reinforcement Learning for Adaptive Cache Reuse in Video Diffusion Acceleration [[PDF](https://arxiv.org/abs/2610.10457)]
+
+[arxiv 2026.10]Real-Time Joint Audio-Video Generation by Parallel Adapter Composition [[PDF](https://arxiv.org/abs/2610.10343)]
+
 
 ## end of speed
 
@@ -4261,6 +4271,8 @@ Holistic Attribute Control \[[PDF](https://openaccess.thecvf.com/content_ECCV_20
 
 [arxiv 2026.10]BoxWorld: Let World Engines Control and Video Generators Render [[PDF](https://arxiv.org/abs/2610.36371),[Page](https://boxworld-web.github.io/)]
 
+[arxiv 2026.10]Matrix-Game 4.0: Harnessing Video Models for Real-Time Playable Game Worlds [[PDF](https://arxiv.org/abs/2610.27999),[Page](https://matrix-game-v4-0.github.io/page/)]
+
 
 ## end of world model
 
@@ -4342,6 +4354,30 @@ Holistic Attribute Control \[[PDF](https://openaccess.thecvf.com/content_ECCV_20
 [arxiv 2026.08] LayerRecall: A State-Conditioned Memory Router for Long-Horizon Consistency in Video Generation  [[PDF](https://arxiv.org/abs/2608.28460)] ![Code](https://img.shields.io/github/stars/Yixuan-Ding-ZJU/LayerRecall?style=social&label=Star)
 
 [arxiv 2026.08] DensityKV: Density-Guided KV Cache Compression for Long Video Generation  [[PDF](https://arxiv.org/abs/2608.27922),[Page](https://github.com/ZhaoWQQ/DensityKV)]
+
+[arxiv 2026.10]Recast the Past: Stable Long Video Generation with Full Context Memory [[PDF](https://arxiv.org/abs/2610.27986),[Page](https://github.com/scottykma/Recam)] ![Code](https://img.shields.io/github/stars/scottykma/Recam?style=social&label=Star)
+
+[arxiv 2026.10]Persistent Planar Memory for Video World Models [[PDF](https://arxiv.org/abs/2610.23795)]
+
+[arxiv 2026.10]Execution Before Memory: Diagnosing Memory Failures in Video World Models [[PDF](https://arxiv.org/abs/2610.23542),[Page](https://hku-mmlab.github.io/MIST/)]
+
+[arxiv 2026.10]Momentum: Persistent Dynamics for Video World Models [[PDF](https://arxiv.org/abs/2610.23423)]
+
+[arxiv 2026.10]Velox: Spatial Memory Makes World Models Efficient [[PDF](https://arxiv.org/abs/2610.22311)]
+
+[arxiv 2026.10]Orbia: Do Generated Videos Form a Consistent 3D World? [[PDF](https://arxiv.org/abs/2610.20693),[Page](https://orbia-bench.github.io/)]
+
+[arxiv 2026.10]Long-horizon Video Generation with Slot Memory Addressed By Region Tokens [[PDF](https://arxiv.org/abs/2610.19257),[Page](https://eren-cetin.github.io/SMART/)]
+
+[arxiv 2026.10]WorldMemBench: A Comprehensive Benchmark for Memory of Video World Models [[PDF](https://arxiv.org/abs/2610.19063)]
+
+[arxiv 2026.10]CORAL-KV: Compact Cross-Layer Prediction and Residual Coding for Autoregressive Video KV Caches [[PDF](https://arxiv.org/abs/2610.12514)]
+
+[arxiv 2026.10]WorldAlign: Decoupled 4D Reward for World-Consistent Video Generation [[PDF](https://arxiv.org/abs/2610.12382),[Page](https://worldalign.github.io/)]
+
+[arxiv 2026.10]Memory Forcing: Attendable Mid-Horizon History for Streaming Video Generation [[PDF](https://arxiv.org/abs/2610.11756)]
+
+[arxiv 2026.10]GRACE: Generation-aware latent compression for efficient video generation [[PDF](https://arxiv.org/abs/2610.10524),[Page](https://cvlab-kaist.github.io/GRACE/)]
 
 
 ## end of memory
@@ -4626,7 +4662,5 @@ Holistic Attribute Control \[[PDF](https://openaccess.thecvf.com/content_ECCV_20
 
 [arxiv 2026.05] GEM-4D: Geometry-Enhanced Video World Models for Robot Manipulation  [[PDF](https://arxiv.org/abs/2605.22882)]
 
-
-
-[arxiv 2026.03]   [[PDF](),[Page]()] ![Code](https://img.shields.io/github/stars/xxx?style=social&label=Star)
+[arxiv 2026.10]Video Prediction Policy 2: Predict Better, Act Better [[PDF](https://arxiv.org/abs/2610.10270)]
 
