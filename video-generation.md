@@ -2653,6 +2653,10 @@ Holistic Attribute Control \[[PDF](https://openaccess.thecvf.com/content_ECCV_20
 
 [arxiv 2026.10]Real-Time Joint Audio-Video Generation by Parallel Adapter Composition [[PDF](https://arxiv.org/abs/2610.10343),[Page](https://pac-demo-2027.github.io/demo/#live)]
 
+[arxiv 2026.12]Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming [[PDF](https://arxiv.org/abs/2612.05429),[Page](https://www.vidu.com/vidu-stream/avatar)] ![Code](https://img.shields.io/github/stars/shengshu-ai/Vidu-S3?style=social&label=Star)
+
+[arxiv 2026.12]SenseNova-Realita: Real-Time Streaming Audio-Video Generation for Interactive Digital Humans [[PDF](),[Page](https://www.sensenova.ai/realita)] ![Code](https://img.shields.io/github/stars/OpenSenseNova/SenseNova-Realita?style=social&label=Star)
+
 
 
 
