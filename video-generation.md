@@ -563,6 +563,14 @@ Holistic Attribute Control \[[PDF](https://openaccess.thecvf.com/content_ECCV_20
 
 [arxiv 2026.07]SANA-Video 2.0: Hybrid Linear Attention with Attention Residuals for Efficient Video Generation [[PDF](https://arxiv.org/abs/2607.21553)]
 
+[arxiv 2026.08] Magi-2 Preview [[PDF](https://sand.ai/blog/magi-2-preview),[Page](https://sand.ai/)] ![Code](https://img.shields.io/github/stars/SandAI-org/MAGI-2-preview?style=social&label=Star)
+
+[arxiv 2026.08] Minimax-H3 [[PDF](https://github.com/MiniMax-AI/MiniMax-H3),[Page](https://github.com/MiniMax-AI/MiniMax-H3)] ![Code](https://img.shields.io/github/stars/MiniMax-AI/MiniMax-H3?style=social&label=Star)
+
+[arxiv 2026.11] Magi-2  [[PDF](),[Page](https://sand.ai/)]
+
+
+
 
 ## end of diffusion
 
