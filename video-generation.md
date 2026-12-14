@@ -620,9 +620,11 @@ Holistic Attribute Control \[[PDF](https://openaccess.thecvf.com/content_ECCV_20
 
 [arxiv 2026.09] LynnReal-Omni: Native multi-modal Video Generation for Agentic Visual Workflows  [[PDF](https://arxiv.org/abs/2609.15863),[Page](https://github.com/LynnReal-AI/LynnReal-Omni)] ![Code](https://img.shields.io/github/stars/LynnReal-AI/LynnReal-Omni?style=social&label=Star)
 
+[arxiv 2026.09]MVAgent: Multi-Agent Video Generation via Consistent Condition Construction and Shot-Level Policy Optimization [[PDF](https://arxiv.org/abs/2609.30609)]
+
 [arxiv 2026.10]Auto-Director: Leveraging Multi-Agent Collaboration for Autonomous Video Editing [[PDF](https://arxiv.org/abs/2610.28346)]
 
-[arxiv 2026.03]   [[PDF](),[Page]()] ![Code](https://img.shields.io/github/stars/xxx?style=social&label=Star)
+[arxiv 2026.10]DramaAgent: Agentic Storytelling Video Generation [[PDF](https://arxiv.org/abs/2610.00097)]
 
 
 
@@ -1172,6 +1174,11 @@ Holistic Attribute Control \[[PDF](https://openaccess.thecvf.com/content_ECCV_20
 [arxiv 2026.09] Encore: Infinite Audio-Video Generation with Adaptive Signal Routing  [[PDF](https://arxiv.org/abs/2609.04249)]
 
 [arxiv 2026.09] Recency Forcing: Bridging the Long-Horizon Gap in Autoregressive Video Generation  [[PDF](https://arxiv.org/abs/2609.19729)]
+
+[arxiv 2026.09]FrameMorrow: Future-guided Frame Selection with Prospective Tokens for Long-Horizon Video Generation [[PDF](https://arxiv.org/abs/2609.38839)]
+
+[arxiv 2026.09]LongTake: Learning to Sustain Dynamics in Long-Horizon Video Generation [[PDF](https://arxiv.org/abs/2609.38562)]
+
 
 [arxiv 2026.10]Direct Forcing: A Single-Stage Training Recipe for Few-Step Autoregressive Text-to-Video Generation [[PDF](https://arxiv.org/abs/2610.30861),[Page](https://github.com/xuhaojun1/Direct-Forcing)] ![Code](https://img.shields.io/github/stars/xuhaojun1/Direct-Forcing?style=social&label=Star)
 
@@ -2181,8 +2188,12 @@ Holistic Attribute Control \[[PDF](https://openaccess.thecvf.com/content_ECCV_20
 
 [arxiv 2026.08]MirrorWorld: Taming Video Diffusion Models for Mirror Reflection Generation [[PDF](https://arxiv.org/abs/2608.07463),[Page](https://youjunzhao.github.io/MirrorWorld/)]
 
+[arxiv 2026.09]EPIC: Epipolar-Consistent 360° Immersive Stereo Video Generation [[PDF](https://arxiv.org/abs/2609.38689)]
 
-[arxiv 2026.03]   [[PDF](),[Page]()] ![Code](https://img.shields.io/github/stars/xxx?style=social&label=Star)
+[arxiv 2026.09]Exo2EgoHOI: Hand-Object-Interaction Aware Exocentric-to-Egocentric Video Generation [[PDF](https://arxiv.org/abs/2609.38615)]
+
+
+[arxiv 2026.10]Soundwich: Video Generation with Layered and Controllable Audio [[PDF](https://arxiv.org/abs/2610.00691),[Page](https://github.com/CodyNing/Soundwich)] ![Code](https://img.shields.io/github/stars/CodyNing/Soundwich?style=social&label=Star)
 
 # end of downstream
 
@@ -2570,6 +2581,8 @@ Holistic Attribute Control \[[PDF](https://openaccess.thecvf.com/content_ECCV_20
 
 [arxiv 2025.12]  KlingAvatar 2.0 Technical Report [[PDF](https://arxiv.org/abs/2512.13313),[Page](https://app.klingai.com/global/ai-human/image/new/)] 
 
+[arxiv 2025.12]  LongCat-Video-Avatar Technical Report [[PDF](https://github.com/meituan-longcat/LongCat-Video/blob/main/assets/LongCat-Video-Avatar-Tech-Report.pdf),[Page](https://meigen-ai.github.io/LongCat-Video-Avatar/)] ![Code](https://img.shields.io/github/stars/meituan-longcat/LongCat-Video?style=social&label=Star)
+
 [arxiv 2025.12]  TalkVerse: Democratizing Minute-Long Audio-Driven Video Generation [[PDF](https://arxiv.org/abs/2512.14938),[Page](https://zhenzhiwang.github.io/talkverse/)] ![Code](https://img.shields.io/github/stars/snap-research/TalkVerse?style=social&label=Star)
 
 [arxiv 2025.12] ActAvatar: Temporally-Aware Precise Action Control for Talking Avatars  [[PDF](https://arxiv.org/abs/2512.19546),[Page](https://ziqiaopeng.github.io/ActAvatar/)] 
@@ -2584,6 +2597,11 @@ Holistic Attribute Control \[[PDF](https://openaccess.thecvf.com/content_ECCV_20
 
 [arxiv 2026.04] LPM 1.0: Video-based Character Performance Model  [[PDF](https://arxiv.org/abs/2604.07823),[Page](https://large-performance-model.github.io)] ![Code](https://img.shields.io/github/stars/large-performance-model/large-performance-model.github.io?style=social&label=Star)
 
+[arxiv 2026.05]  LongCat-Video-Avatar 1.5 Technical Report [[PDF](https://arxiv.org/abs/2605.26486),[Page](https://meigen-ai.github.io/LongCat-Video-Avatar-1.5-Page/)] ![Code](https://img.shields.io/github/stars/meituan-longcat/LongCat-Video?style=social&label=Star)
+
+[arxiv 2026.10]Kandinsky S2V 1.0: Audio-Driven Avatar Video Generation [[PDF](https://arxiv.org/abs/2610.19290)]
+
+[arxiv 2026.11]  LongCat-Video-Avatar 1.6 Technical Report [[PDF](https://github.com/meituan-longcat/LongCat-Video/blob/main/assets/LongCat-Video-Avatar-1.6-Tech-Report.pdf),[Page](https://meigen-ai.github.io/LongCat-Video-Avatar-1.6-Page/)] ![Code](https://img.shields.io/github/stars/meituan-longcat/LongCat-Video?style=social&label=Star)
 
 [arxiv 2026.03]   [[PDF](),[Page]()] ![Code](https://img.shields.io/github/stars/xxx?style=social&label=Star)
 
@@ -2751,6 +2769,7 @@ Holistic Attribute Control \[[PDF](https://openaccess.thecvf.com/content_ECCV_20
 
 [arxiv 2026.08] Grounded-Exo2Ego: Structured Semantic Grounding for Robust Exocentric-to-Egocentric Video Generation  [[PDF](https://arxiv.org/abs/2608.20534),[Page](https://research.nvidia.com/labs/amri/projects/grounded-exo2ego/)]
 
+[arxiv 2026.10]Ego2Act: Evaluating Goal-Directed Manipulation in Egocentric Video Generation [[PDF](https://arxiv.org/abs/2610.01092)]
 
 
 ## Face swapping 
@@ -3768,6 +3787,10 @@ Holistic Attribute Control \[[PDF](https://openaccess.thecvf.com/content_ECCV_20
 
 [arxiv 2026.10]Reading, Writing, Sharing, and Interacting with the World through Video [[PDF](https://arxiv.org/abs/2610.31668),[Page](https://vid-gen.github.io/video-world-model-survey)]
 
+[arxiv 2026.10]Video Generation Models: A Survey of Post-Training and Alignment [[PDF](https://arxiv.org/abs/2610.00812),[Page](https://github.com/people-robots/Awesome-Video-Generation-Post-Training)] ![Code](https://img.shields.io/github/stars/people-robots/Awesome-Video-Generation-Post-Training?style=social&label=Star)
+
+
+
 ## Edge device
 [arxiv 2026.01] SnapGen++: Unleashing Diffusion Transformers for Efficient High-Fidelity Image Generation on Edge Devices  [[PDF](https://arxiv.org/pdf/2601.08303)]
 
@@ -4046,6 +4069,25 @@ Holistic Attribute Control \[[PDF](https://openaccess.thecvf.com/content_ECCV_20
 
 [arxiv 2026.09] Uncertainty DMD: Restoring Diversity in Few-Step Autoregressive Video Distillation  [[PDF](https://arxiv.org/abs/2609.11265),[Page](https://scdzx.github.io/Uncertainty-DMD/)]
 
+[arxiv 2026.09]Enhancing Autoregressive Video Generation via Representation Adversarial Distillation [[PDF](https://arxiv.org/abs/2609.40037)]
+
+[arxiv 2026.09]Uncertainty-Aware Consistency Distillation for Few-Step Video Generation [[PDF](https://arxiv.org/abs/2609.39132)]
+
+[arxiv 2026.09]DeCoPrune: Efficient KV-Cache Pruning for Autoregressive Video Diffusion via Denoising Consistency [[PDF](https://arxiv.org/abs/2609.39096)]
+
+[arxiv 2026.09]PARK: Accurate Block Retrieval for Sparse Attention in Video Diffusion Transformers [[PDF](https://arxiv.org/abs/2609.38978)]
+
+[arxiv 2026.09]DyMD: Preserving Interaction Dynamics through Distribution Matching Distillation in Few-Step Video World Models [[PDF](https://arxiv.org/abs/2609.31349)]
+
+[arxiv 2026.09]Where Compute Matters: Heterogeneous Attention for Efficient Video Diffusion [[PDF](https://arxiv.org/abs/2609.31050)]
+
+[arxiv 2026.09]Accelerating Video Diffusion via Training-Free Trajectory Routing [[PDF](https://arxiv.org/abs/2609.30096)]
+
+[arxiv 2026.09]ViRDM: Taming Representation Distribution Matching for Few-Step Causal Video Generation [[PDF](https://arxiv.org/abs/2609.28923)]
+
+[arxiv 2026.09]QuantWM: Temporally Consistent 2-Bit KV Cache Quantization for World Models and Video Generation [[PDF](https://arxiv.org/abs/2609.26425)]
+
+
 [arxiv 2026.10]Sparsity Should Be ALLOTted by Output: Training-Free Allocation of Block-Sparse Attention for Video Diffusion Transformers [[PDF](https://arxiv.org/abs/2610.29441)]
 
 [arxiv 2026.10]MORCA: Offline-to-Online Reinforcement Learning for Adaptive Cache Reuse in Video Diffusion Acceleration [[PDF](https://arxiv.org/abs/2610.10457)]
@@ -4057,6 +4099,8 @@ Holistic Attribute Control \[[PDF](https://openaccess.thecvf.com/content_ECCV_20
 [arxiv 2026.10]DuoMatching: Joint-Marginal Distribution Matching for Few-Step Video Generation [[PDF](https://arxiv.org/abs/2610.03543)]
 
 [arxiv 2026.10]TRAC: Trajectory-aware Reuse and Adaptive Correction for Efficient Autoregressive Video Generation [[PDF](https://arxiv.org/abs/2610.02779)]
+
+[arxiv 2026.10]SemanTok: Predictable Semantic Tokens for Efficient Autoregressive Video Generation [[PDF](https://arxiv.org/abs/2610.00686)]
 
 
 ## end of speed
@@ -4291,6 +4335,11 @@ Holistic Attribute Control \[[PDF](https://openaccess.thecvf.com/content_ECCV_20
 
 [arxiv 2026.09] Programmable World Model  [[PDF](https://arxiv.org/abs/2609.10540),[Page](https://alaya-lab.github.io/pwm)]
 
+[arxiv 2026.09]Code Plans, Diffusion Renders: Open-Ended Generative World Modeling [[PDF](https://arxiv.org/abs/2609.26458),[Page](https://becauseimbatman0.github.io/CoDeR)]
+
+[arxiv 2026.09]GameDirector: Decoupling Gameplay Logic from Rendering for Player-Configurable Game World Models [[PDF](https://arxiv.org/abs/2609.25652),[Page](https://jimntu.github.io/gamedirector/)]
+
+
 [arxiv 2026.10]Hy-Nomas: Towards Free-form Interactive World Generation [[PDF](https://arxiv.org/abs/2610.36729)]
 
 [arxiv 2026.10]BoxWorld: Let World Engines Control and Video Generators Render [[PDF](https://arxiv.org/abs/2610.36371),[Page](https://boxworld-web.github.io/)]
@@ -4379,6 +4428,10 @@ Holistic Attribute Control \[[PDF](https://openaccess.thecvf.com/content_ECCV_20
 
 [arxiv 2026.08] DensityKV: Density-Guided KV Cache Compression for Long Video Generation  [[PDF](https://arxiv.org/abs/2608.27922),[Page](https://github.com/ZhaoWQQ/DensityKV)]
 
+[arxiv 2026.09]LOCI: Spatial Linear Memory for Streaming World Models [[PDF](https://arxiv.org/abs/2609.40222),[Page](https://xiaji2021.github.io/LOCI/)]
+
+[arxiv 2026.09]The Past Frames the Future: Memory for Autoregressive Video Generation [[PDF](https://arxiv.org/abs/2609.28466)]
+
 [arxiv 2026.10]Recast the Past: Stable Long Video Generation with Full Context Memory [[PDF](https://arxiv.org/abs/2610.27986),[Page](https://github.com/scottykma/Recam)] ![Code](https://img.shields.io/github/stars/scottykma/Recam?style=social&label=Star)
 
 [arxiv 2026.10]Persistent Planar Memory for Video World Models [[PDF](https://arxiv.org/abs/2610.23795)]
@@ -4413,6 +4466,7 @@ Holistic Attribute Control \[[PDF](https://openaccess.thecvf.com/content_ECCV_20
 
 [arxiv 2026.10]MosaiChunk: Compositing Spatio-Temporal Memory for Autoregressive Video Generation [[PDF](https://arxiv.org/abs/2610.02153),[Page](https://mosaichunk.github.io/)]
 
+[arxiv 2026.10]Towards Subject Consistency over Dynamic Subject Sets in Video Generation [[PDF](https://arxiv.org/abs/2610.01052),[Page](https://dynsc-paper.pages.dev/)]
 
 ## end of memory
 
@@ -4575,6 +4629,10 @@ Holistic Attribute Control \[[PDF](https://openaccess.thecvf.com/content_ECCV_20
 
 [arxiv 2026.08] Aligning Human Sense: Calibrated Distributional Reward Learning for Video Generation  [[PDF](https://arxiv.org/abs/2608.21425)]
 
+[arxiv 2026.09]PartiCam: Camera Controlled Video Generation with Reward Guidance [[PDF](https://arxiv.org/abs/2609.39504)]
+
+[arxiv 2026.09]AV-GRPO: Modality-Anchored Decoupling Diffusion Reinforcement Learning for Joint Audio-Video Generation [[PDF](https://arxiv.org/abs/2609.29816)]
+
 [arxiv 2026.03]   [[PDF](),[Page]()] ![Code](https://img.shields.io/github/stars/xxx?style=social&label=Star)
 ## end of feedback
 
@@ -4625,10 +4683,15 @@ Holistic Attribute Control \[[PDF](https://openaccess.thecvf.com/content_ECCV_20
 
 [arxiv 2026.09] PhysStream: Streaming Physics-Grounded Video Generation with Structured Scene Memory and Fine-Grained Motion Control  [[PDF](https://arxiv.org/abs/2609.17521)]
 
+[arxiv 2026.09]Physis-Lang: Self-Evolving Language as a Physical Representation for Video World Model [[PDF](https://arxiv.org/abs/2609.40358)]
+
+[arxiv 2026.09]OneWorld: Learning Consistent Physics Across Actions in World Models [[PDF](https://arxiv.org/abs/2609.30946)]
+
 [arxiv 2026.10]Does Physics Live in the Activations? Localizing Physical Quantities in Video Diffusion Models [[PDF](https://arxiv.org/abs/2610.03154)]
 
 [arxiv 2026.10]HiPhy: Hierarchical Alignment for Physically-Plausible Multi-Principle Video Generation [[PDF](https://arxiv.org/abs/2610.02197),[Page](https://hiphy-video.github.io/)]
 
+[arxiv 2026.10]PhysicsLENS: Diagnosing Physical Property Blindness in Video Generation Models [[PDF](https://arxiv.org/abs/2610.01162)]
 
 ## end of physics
 
