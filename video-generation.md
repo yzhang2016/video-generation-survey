@@ -1183,6 +1183,9 @@ Holistic Attribute Control \[[PDF](https://openaccess.thecvf.com/content_ECCV_20
 
 [arxiv 2026.10]Connected Self Forcing: Beyond Local Learning in Video Autoregression [[PDF](https://arxiv.org/abs/2610.12156),[Page](https://eastbeanzhang.github.io/CSF/)]
 
+[arxiv 2026.10]In-Distribution Forcing for Long Video Generation at Test Time [[PDF](https://arxiv.org/abs/2610.03120)]
+
+
 ## end of long video
 
 
@@ -1505,7 +1508,10 @@ Holistic Attribute Control \[[PDF](https://openaccess.thecvf.com/content_ECCV_20
 
 [arxiv 2026.08] 4DStreamCtrl: Interactive Video Generation with Online 4D Control  [[PDF](https://arxiv.org/abs/2608.25479)]
 
-[arxiv 2026.03]   [[PDF](),[Page]()] ![Code](https://img.shields.io/github/stars/xxx?style=social&label=Star)
+[arxiv 2026.10]4Director: Controlling Video World Models with Rigid 3D Geometry [[PDF](https://arxiv.org/abs/2610.02160),[Page](https://stability-ai.github.io/4director/)]
+
+[arxiv 2026.10]Oneira: From Open-Ended Generation to Open-World Interaction in Video World Models [[PDF](https://arxiv.org/abs/2610.01614),[Page](https://madaoer.github.io/projects/oneira)]
+
 
 ## end of control
 
@@ -2330,6 +2336,9 @@ Holistic Attribute Control \[[PDF](https://openaccess.thecvf.com/content_ECCV_20
 
 [arxiv 2026.10]ReferStream: Interactive Subject Injection for Streaming Video Generation [[PDF](https://arxiv.org/abs/2610.37566),[Page](https://xushuolin.github.io/ReferStream/)]
 
+[arxiv 2026.10]Custom Forcing: Training-Free Subject Customization for Autoregressive Video Generation [[PDF](https://arxiv.org/abs/2610.02914),[Page](https://gustn9609.github.io/custom-forcing/)]
+
+
 [arxiv 2026.03]   [[PDF](),[Page]()] ![Code](https://img.shields.io/github/stars/xxx?style=social&label=Star)
 
 ## End of concept
@@ -2623,6 +2632,10 @@ Holistic Attribute Control \[[PDF](https://openaccess.thecvf.com/content_ECCV_20
 [arxiv 2026.08]Avatar-Forever: Decoupled Parallel Training for High-Quality Real-Time Infinite Avatars [[PDF](https://arxiv.org/abs/2608.12107)]
 
 [arxiv 2026.08]LiveAnimate: Stable Long-Form Streaming Human Animation in Real-Time [[PDF](https://arxiv.org/abs/2608.11745)]
+
+[arxiv 2026.10]Real-Time Joint Audio-Video Generation by Parallel Adapter Composition [[PDF](https://arxiv.org/abs/2610.10343),[Page](https://pac-demo-2027.github.io/demo/#live)]
+
+
 
 
 ## Multi-person talking Video Generation 
@@ -3262,6 +3275,9 @@ Holistic Attribute Control \[[PDF](https://openaccess.thecvf.com/content_ECCV_20
 
 [arxiv 2026.09] MDN-Control: Mask-Depth-Noise Guided Region Control for Multi-Subject Video Editing  [[PDF](https://arxiv.org/abs/2609.16475)]
 
+[arxiv 2026.10]ALIVE: Interaction-Aligned Object Insertion for First-Frame-Guided Video Editing [[PDF](https://arxiv.org/abs/2610.08779),[Page](https://real-time-video-research.github.io/alive/)]
+
+
 # end of editing
 
 
@@ -3569,8 +3585,9 @@ Holistic Attribute Control \[[PDF](https://openaccess.thecvf.com/content_ECCV_20
 
 [arxiv 2026.08]DreamX-Phi 1.0: Action-Conditioned Video World Model for Robotic Manipulation [[PDF](https://arxiv.org/abs/2608.13489),[Page](https://github.com/AMAP-ML/DreamX-Phi)]
 
-
 [arxiv 2026.10]TAPESTRY: A Single Backbone for Video Generation and Robot Control [[PDF](https://arxiv.org/abs/2610.36823)]
+
+[arxiv 2026.10]Video Prediction Policy 2: Predict Better, Act Better [[PDF](https://arxiv.org/abs/2610.10270)]
 
 [arxiv 2026.03]   [[PDF](),[Page]()] ![Code](https://img.shields.io/github/stars/xxx?style=social&label=Star)
 
@@ -3731,6 +3748,7 @@ Holistic Attribute Control \[[PDF](https://openaccess.thecvf.com/content_ECCV_20
 
 [arxiv 2026.10]StreamEval: Evaluating Interactive Streaming Video Generation Models [[PDF](https://arxiv.org/abs/2610.28402),[Page](https://streameval.ai/?family=streaming_interaction&group=general_interaction)]
 
+[arxiv 2026.10]World Models&#39; Last Exam in Physics [[PDF](https://arxiv.org/abs/2610.08791)]
 
 ## end of evaluation
 
@@ -4033,6 +4051,12 @@ Holistic Attribute Control \[[PDF](https://openaccess.thecvf.com/content_ECCV_20
 [arxiv 2026.10]MORCA: Offline-to-Online Reinforcement Learning for Adaptive Cache Reuse in Video Diffusion Acceleration [[PDF](https://arxiv.org/abs/2610.10457)]
 
 [arxiv 2026.10]Real-Time Joint Audio-Video Generation by Parallel Adapter Composition [[PDF](https://arxiv.org/abs/2610.10343)]
+
+[arxiv 2026.10]CtrlCache: Accelerating Interactive Video World Models with Control-Aware Caching [[PDF](https://arxiv.org/abs/2610.08777),[Page](https://wrecklong.github.io/CtrlCache/)]
+
+[arxiv 2026.10]DuoMatching: Joint-Marginal Distribution Matching for Few-Step Video Generation [[PDF](https://arxiv.org/abs/2610.03543)]
+
+[arxiv 2026.10]TRAC: Trajectory-aware Reuse and Adaptive Correction for Efficient Autoregressive Video Generation [[PDF](https://arxiv.org/abs/2610.02779)]
 
 
 ## end of speed
@@ -4379,6 +4403,16 @@ Holistic Attribute Control \[[PDF](https://openaccess.thecvf.com/content_ECCV_20
 
 [arxiv 2026.10]GRACE: Generation-aware latent compression for efficient video generation [[PDF](https://arxiv.org/abs/2610.10524),[Page](https://cvlab-kaist.github.io/GRACE/)]
 
+[arxiv 2026.10]LoGo: Local-Global Rewards for Consistent Long-Horizon Video Generation [[PDF](https://arxiv.org/abs/2610.03636),[Page](https://ziqi-ma.github.io/logo-website/)] ![Code](https://img.shields.io/github/stars/ziqi-ma/logo?style=social&label=Star)
+
+[arxiv 2026.10]Weave Forcing: Compositional Memory Routing for Interactive Long Video Generation [[PDF](https://arxiv.org/abs/2610.03510)]
+
+[arxiv 2026.10]Spatial Memory Intelligence: Endowing World Models with Understanding-Driven Long-Term Memory [[PDF](https://arxiv.org/abs/2610.02521),[Page](https://spatial-memory-intelligence.github.io/)]
+
+[arxiv 2026.10]World Observer: Joint Actor-Observer Generation for Persistent World Modeling [[PDF](https://arxiv.org/abs/2610.02162)]
+
+[arxiv 2026.10]MosaiChunk: Compositing Spatio-Temporal Memory for Autoregressive Video Generation [[PDF](https://arxiv.org/abs/2610.02153),[Page](https://mosaichunk.github.io/)]
+
 
 ## end of memory
 
@@ -4591,7 +4625,12 @@ Holistic Attribute Control \[[PDF](https://openaccess.thecvf.com/content_ECCV_20
 
 [arxiv 2026.09] PhysStream: Streaming Physics-Grounded Video Generation with Structured Scene Memory and Fine-Grained Motion Control  [[PDF](https://arxiv.org/abs/2609.17521)]
 
+[arxiv 2026.10]Does Physics Live in the Activations? Localizing Physical Quantities in Video Diffusion Models [[PDF](https://arxiv.org/abs/2610.03154)]
 
+[arxiv 2026.10]HiPhy: Hierarchical Alignment for Physically-Plausible Multi-Principle Video Generation [[PDF](https://arxiv.org/abs/2610.02197),[Page](https://hiphy-video.github.io/)]
+
+
+## end of physics
 
 ## Improving AR 
 [arxiv 2026.03] AR-CoPO: Align Autoregressive Video Generation with Contrastive Policy Optimization  [[PDF](https://arxiv.org/abs/2603.17461)]
